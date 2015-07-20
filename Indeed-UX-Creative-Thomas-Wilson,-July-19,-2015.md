@@ -84,18 +84,19 @@ Though my sample group wasn’t large and was not totally blind, my finding were
 
 *****************************************************
 ##Who they are.
-Five women in Healthcare profession:
+###Five women in Healthcare profession:
 Titles: RN, Nurse Manager, two Nurse Practitioners and Respiratory Therapist. (Dell Children's)
 ###On qualitative questions:
 3 out of five shared they changed jobs over location/commute. They other two shared work/life balance was a determining factor for their decisions.
 ###On qualitative questions:
 Nothing definitive or noteworthy.
 
-Five males in IT, Data and UX profession: (Dun and Bradstreet and Rackspace)
+###Five males in IT, Data and UX profession: (Dun and Bradstreet and Rackspace)
 Titles: CTO, two UI/UX Architects, Front End Web developer and IT manager.
-###On qualitative questions:
+
+####On qualitative questions:
 Overwhelmingly (4 to 1) stated salary and growth were key factors in their changing jobs. The anomaly stated commute was key factor.
-###On quantitative questions:
+####On quantitative questions:
 Most remained indifferent except on growth and payscale which they all shared was very important.
 
 
