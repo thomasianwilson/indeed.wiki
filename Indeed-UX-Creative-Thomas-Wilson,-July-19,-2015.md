@@ -72,6 +72,7 @@ Ex: Length of process. How many interviews and over how long.
 ## Deliverable 3, Research and Survey Findings. 
 Though my sample group wasn’t large and was not totally blind, my finding were interesting. Unfortunately the genders were split because of the fields and my immediate access to them. One went as far as to write, “my children come first.” Under the question. I meant to create primary, secondary and tertiary personas but ran out of time.
 
+*****************************************************
 ##Who they are.
 Five women in Healthcare profession:
 Titles: RN, Nurse Manager, two Nurse Practitioners and Respiratory Therapist. (Dell Children's)
@@ -87,6 +88,8 @@ Overwhelmingly (4 to 1) stated salary and growth were key factors in their chang
 ###On quantitative questions:
 Most remained indifferent except on growth and payscale which they all shared was very important.
 
+
+*****************************************************
 
 
 ### Deliverable 4, Nomenclature, naming/branding
@@ -131,16 +134,18 @@ You’ve applied and got an interview! Now what?
 4. “Why are you best for this job?” 
 5. “What are your weaknesses?”
 
+
+*****************************************************
+
 ##Artifacts
-https://github.com/thomasianwilson/indeed/raw/2cd361916ad2ca46c4602ee46607410e140138c4/20150719_204002.jpg
-https://github.com/thomasianwilson/indeed/blob/2cd361916ad2ca46c4602ee46607410e140138c4/IndeedWorks.png
+![image](https://github.com/thomasianwilson/indeed/raw/2cd361916ad2ca46c4602ee46607410e140138c4/20150719_204002.jpg)
+![image](https://github.com/thomasianwilson/indeed/blob/2cd361916ad2ca46c4602ee46607410e140138c4/IndeedWorks.png)
 
 
 ##More Research:
 https://www.interaction-design.org/encyclopedia/information_foraging_theory.html
 
 http://money.usnews.com/money/blogs/outside-voices-careers/2014/10/20/expect-these-5-questions-at-your-next-interview
-
 
 
 
