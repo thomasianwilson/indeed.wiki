@@ -1,5 +1,5 @@
-## Deliverable 1, USER STORY:
-Because I’m an Indeed user I need to be able to prepare for my interview once I’ve applied and get an interview. I need to be able to search other interviewee’s comments and experiences to determine my likelihood of being hired and discern if job is a good fit.
+## Deliverable 1, User Story:
+Because I’m an Indeed user I need to be able to prepare for my interview process once I’ve applied for a job on Indeed.com or through my mobile app. I need to be able to search other interviewee’s comments and experiences to determine my likelihood of being hired and if job/company is a good fit.
 
 
 ***********************************************************************
