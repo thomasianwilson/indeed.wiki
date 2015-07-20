@@ -92,17 +92,17 @@ Most remained indifferent except on growth and payscale which they all shared wa
 *****************************************************
 
 
-### Deliverable 4, Nomenclature, naming/branding
-PROFESSIONAL (3 + years):
+#### Deliverable 4, Nomenclature, naming/branding
+PROFESSIONAL
 1. Indeed Works
 2. ProWorks
 
-###NEW GRAD (2 yrs or less)
+####NEW GRAD 
 1. College 2 Colleague
 2. Career Coach
 3. Grad Works
 
-###BOTH, Pro and New Grad:
+####BOTH, Pro and New Grad:
 1. Indeed Insight
 2. Interview Insight
 3. Career Advisor
