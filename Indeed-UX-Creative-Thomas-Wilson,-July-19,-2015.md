@@ -7,7 +7,7 @@ I tackled the request from an ideation, fact finding and solution angle because 
 “I’m a job seeker that finds it difficult to know what to expect when interviewing. Every company is a little different. Standards change and I want some career advice and guidance as to what’s next, so I can put my best foot forward and have a competitive edge.”
 
 ####I used flat design with respect to Gestalt User Centered principals.
-I didn’t adhere to any particular design language or standards as none were provided me and I wanted to just rough some low-fi to med-fi artifacts (crazy 6s) And get some of the preliminary ideation accomplished. The most discerning query online is the job seeking informavore. We’re talking about livelihoods and quality of life. I took special care in naming and labels. Adhering to way finding principals and the standard of Krug’s Don’t Make Them Think.
+I didn’t adhere to any particular design language or standards as none were provided me and I wanted to just rough some low-fi to med-fi artifacts (crazy 6s) And get some of the preliminary ideation accomplished. The most discerning query online is the job seeking informavore. We’re talking about livelihoods and quality of life. I took special care in naming and labels. Adhering to way finding principals and the standard of Krug’s Don’t Make Them Think. As per Peterson and Brown's findings regarding short term memory, memorable solutions are best delivered in a series of trigrams. Easy on humans and reduces cognitive load for retention.
 
 ## Deliverable 2, Employee Survey
 
@@ -112,6 +112,7 @@ PROFESSIONAL (3 + years):
 
 You’ve applied and got an interview! Now what?
 
+# Deliverable 5, Three Tiered Solution
 ##ProInsight:
 1. Ask a recruiter
 2. Interview Reviews
@@ -144,7 +145,7 @@ You’ve applied and got an interview! Now what?
 ![image](https://github.com/thomasianwilson/indeed/blob/2cd361916ad2ca46c4602ee46607410e140138c4/sketch1.jpg)
 
 ##More Research:
+http://www.simplypsychology.org/peterson-peterson.html
 https://www.interaction-design.org/encyclopedia/information_foraging_theory.html
 http://money.usnews.com/money/blogs/outside-voices-careers/2014/10/20/expect-these-5-questions-at-your-next-interview
-
 
