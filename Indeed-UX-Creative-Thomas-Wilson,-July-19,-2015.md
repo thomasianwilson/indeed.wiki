@@ -1,6 +1,10 @@
 ## Deliverable 1, USER STORY:
 Because I’m an Indeed user I need to be able to prepare for my interview once I’ve applied and get an interview. I need to be able to search other interviewee’s comments and experiences to determine my likelihood of being hired and discern if job is a good fit.
 
+
+***********************************************************************
+
+
 ###Rationale for creative and UX.
 I tackled the request from an ideation, fact finding and solution angle because virtually no UX can be done until these things are overcome. 
 ####I understood our end user problem statement to be: 
@@ -8,6 +12,9 @@ I tackled the request from an ideation, fact finding and solution angle because 
 
 ####I used flat design with respect to Gestalt User Centered principals.
 I didn’t adhere to any particular design language or standards as none were provided me and I wanted to just rough some low-fi to med-fi artifacts (crazy 6s) And get some of the preliminary ideation accomplished. The most discerning query online is the job seeking informavore. We’re talking about livelihoods and quality of life. I took special care in naming and labels. Adhering to way finding principals and the standard of Krug’s Don’t Make Them Think. As per Peterson and Brown's findings regarding short term memory, memorable solutions are best delivered in a series of trigrams. Easy on humans and reduces cognitive load for retention.
+
+***********************************************************************
+
 
 ## Deliverable 2, Employee Survey
 
@@ -69,6 +76,9 @@ Ex: Length of process. How many interviews and over how long.
 1__2__3__4__5__6__7__8__9__10
 
 
+*****************************************************
+
+
 ## Deliverable 3, Research and Survey Findings. 
 Though my sample group wasn’t large and was not totally blind, my finding were interesting. Unfortunately the genders were split because of the fields and my immediate access to them. One went as far as to write, “my children come first.” Under the question. I meant to create primary, secondary and tertiary personas but ran out of time.
 
@@ -90,7 +100,6 @@ Most remained indifferent except on growth and payscale which they all shared wa
 
 
 *****************************************************
-
 
 #Deliverable 4, Nomenclature, naming/branding
 ####PROFESSIONAL
@@ -148,4 +157,3 @@ You’ve applied and got an interview! Now what?
 http://www.simplypsychology.org/peterson-peterson.html
 https://www.interaction-design.org/encyclopedia/information_foraging_theory.html
 http://money.usnews.com/money/blogs/outside-voices-careers/2014/10/20/expect-these-5-questions-at-your-next-interview
-
