@@ -132,7 +132,8 @@ Need to know
 5. “What are your weaknesses?”
 
 ##Artifacts
-https://bitbucket.org/thomasianwilson/indeed/commits/2cd361916ad2ca46c4602ee46607410e140138c4#chg-IndeedWorks.png
+https://raw.githubusercontent.com/thomasianwilson/indeed/2cd361916ad2ca46c4602ee46607410e140138c4/20150719_204002.jpg?token=AMyS0vioL390H2Yfe9AxEOB_-bUNd4kqks5VrGIiwA%3D%3D
+
 
 ##More Research:
 https://www.interaction-design.org/encyclopedia/information_foraging_theory.html
