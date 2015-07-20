@@ -134,9 +134,9 @@ You’ve applied and got an interview! Now what?
 3. Need to Know 
 
 ##What’s Next:
-1st Interview
-2nd interview
-3rd Interview
+1. 1st Interview
+2. 2nd interview
+3. 3rd Interview
 
 ##Top 5 , 1st interview questions
 1. “Why are you leaving current/last job?” 
