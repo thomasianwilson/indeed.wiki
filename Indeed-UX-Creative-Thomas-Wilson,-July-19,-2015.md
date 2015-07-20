@@ -102,7 +102,7 @@ Most remained indifferent except on growth and payscale which they all shared wa
 
 *****************************************************
 
-#Deliverable 4, Nomenclature, naming/branding
+#Deliverable 4, Nomenclature, Naming/Branding
 ####PROFESSIONAL
 1. Indeed Works
 2. ProWorks
@@ -131,7 +131,7 @@ You’ve applied and got an interview! Now what?
 ##ProCenter:
 1. Rate My Resume
 2. What to Show
-3. Need to know 
+3. Need to Know 
 
 ##What’s Next:
 1st Interview
