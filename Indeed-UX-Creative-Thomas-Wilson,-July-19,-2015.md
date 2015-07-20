@@ -132,14 +132,13 @@ Need to know
 5. “What are your weaknesses?”
 
 ##Artifacts
-https://raw.githubusercontent.com/thomasianwilson/indeed/2cd361916ad2ca46c4602ee46607410e140138c4/20150719_204002.jpg?token=AMyS0vioL390H2Yfe9AxEOB_-bUNd4kqks5VrGIiwA%3D%3D
+https://github.com/thomasianwilson/indeed/raw/2cd361916ad2ca46c4602ee46607410e140138c4/20150719_204002.jpg
 
 
 ##More Research:
 https://www.interaction-design.org/encyclopedia/information_foraging_theory.html
 
 http://money.usnews.com/money/blogs/outside-voices-careers/2014/10/20/expect-these-5-questions-at-your-next-interview
-
 
 
 
