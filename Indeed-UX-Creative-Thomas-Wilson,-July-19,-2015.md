@@ -91,33 +91,33 @@ Most remained indifferent except on growth and payscale which they all shared wa
 
 ### Deliverable 4, Nomenclature, naming/branding
 PROFESSIONAL (3 + years):
-Indeed Works
-ProWorks
+1.Indeed Works
+2. ProWorks
 
 ###NEW GRAD (2 yrs or less)
-College 2 Colleague
-Career Coach
-Grad Works
+1.College 2 Colleague
+2.Career Coach
+3.Grad Works
 
 ###BOTH, Pro and New Grad:
-Indeed Insight
-Interview Insight
-Career Advisor
-Vocation Valet
-Candidate Valet
-Career Caddy
+1.Indeed Insight
+2.Interview Insight
+3.Career Advisor
+4.Vocation Valet
+5.Candidate Valet
+6.Career Caddy
 
 You’ve applied and got an interview! Now what?
 
 ##ProInsight:
-Ask a recruiter
-Interview Reviews
-Employee Reviews
+1.Ask a recruiter
+2.Interview Reviews
+3.Employee Reviews
 
 ##ProCenter:
-Rate My Resume
-What to Show
-Need to know 
+1.Rate My Resume
+2.What to Show
+3. Need to know 
 
 ##What’s Next:
 1st Interview
