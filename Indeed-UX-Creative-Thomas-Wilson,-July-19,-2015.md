@@ -123,6 +123,9 @@ Most remained indifferent except on growth and payscale which they all shared wa
 You’ve applied and got an interview! Now what?
 
 # Deliverable 5, Three Tiered Solution
+The artifact attached to this wiki details each button and corresponding page/feature and offering.
+And I mocked up one wireframe that shows "ProInsight" one of the three developed.
+
 ##ProInsight:
 1. Ask a recruiter
 2. Interview Reviews
