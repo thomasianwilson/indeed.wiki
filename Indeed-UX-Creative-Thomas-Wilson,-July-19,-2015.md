@@ -149,7 +149,6 @@ You’ve applied and got an interview! Now what?
 *****************************************************
 
 ##Artifacts
-![image](https://github.com/thomasianwilson/indeed/raw/2cd361916ad2ca46c4602ee46607410e140138c4/20150719_204002.jpg)
 ![image](https://github.com/thomasianwilson/indeed/blob/2cd361916ad2ca46c4602ee46607410e140138c4/IndeedWorks.png)
 ![image](https://github.com/thomasianwilson/indeed/blob/2cd361916ad2ca46c4602ee46607410e140138c4/screens1.png)
 ![image](https://github.com/thomasianwilson/indeed/blob/2cd361916ad2ca46c4602ee46607410e140138c4/sketch1.jpg)
