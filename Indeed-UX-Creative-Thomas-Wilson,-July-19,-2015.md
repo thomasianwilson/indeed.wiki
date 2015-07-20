@@ -1,12 +1,12 @@
 ## Deliverable 1, USER STORY:
 Because I’m an Indeed user I need to be able to prepare for my interview once I’ve applied and get an interview. I need to be able to search other interviewee’s comments and experiences to determine my likelihood of being hired and discern if job is a good fit.
 
-Rationale for creative and UX.
-I tackled the request from an ideation, fact finding and solution angle because virtually no UX can be done until these things are overcome. I understood our end user problem statement to be: 
-
+###Rationale for creative and UX.
+I tackled the request from an ideation, fact finding and solution angle because virtually no UX can be done until these things are overcome. 
+####I understood our end user problem statement to be: 
 “I’m a job seeker that finds it difficult to know what to expect when interviewing. Every company is a little different. Standards change and I want some career advice and guidance as to what’s next, so I can put my best foot forward and have a competitive edge.”
 
-I used flat design with respect to Gestalt User Centered principals.
+####I used flat design with respect to Gestalt User Centered principals.
 I didn’t adhere to any particular design language or standards as none were provided me and I wanted to just rough some low-fi to med-fi artifacts (crazy 6s) And get some of the preliminary ideation accomplished. The most discerning query online is the job seeking informavore. We’re talking about livelihoods and quality of life. I took special care in naming and labels. Adhering to way finding principals and the standard of Krug’s Don’t Make Them Think.
 
 ## Deliverable 2, Employee Survey
@@ -145,7 +145,6 @@ You’ve applied and got an interview! Now what?
 
 ##More Research:
 https://www.interaction-design.org/encyclopedia/information_foraging_theory.html
-
 http://money.usnews.com/money/blogs/outside-voices-careers/2014/10/20/expect-these-5-questions-at-your-next-interview
 
 
