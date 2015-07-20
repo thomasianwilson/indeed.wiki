@@ -92,8 +92,8 @@ Most remained indifferent except on growth and payscale which they all shared wa
 *****************************************************
 
 
-#### Deliverable 4, Nomenclature, naming/branding
-PROFESSIONAL
+#Deliverable 4, Nomenclature, naming/branding
+####PROFESSIONAL
 1. Indeed Works
 2. ProWorks
 
