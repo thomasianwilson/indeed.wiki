@@ -76,7 +76,7 @@ Ex: How they’re perceived in marketplace and they’re doing financially.
 
 
 Being aware specific employer’s interview process
-Ex: Length of process. How many interviews and over how long.
+Ex: Length of process. How many interviews and over how long of a period.
 1__2__3__4__5__6__7__8__9__10
 
 
@@ -84,7 +84,7 @@ Ex: Length of process. How many interviews and over how long.
 
 
 ## Deliverable 3, Research and Survey Findings. 
-Though my sample group wasn’t large and was not totally blind, my finding were interesting. Unfortunately the genders were split because of the fields and my immediate access to them. One went as far as to write, “my children come first.” Under the question. I meant to create primary, secondary and tertiary personas but ran out of time.
+Though my sample group wasn’t large and was not totally blind, my finding were interesting. Unfortunately the genders were split because of the fields and my immediate access to them. One nurse went as far as to write, “my children come first.” Under the question, "What single decision most affects your job search?". I meant to create primary, secondary and tertiary personas but ran out of time.
 
 *****************************************************
 ##Who they are.
