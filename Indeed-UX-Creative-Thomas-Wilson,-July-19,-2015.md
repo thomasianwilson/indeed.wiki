@@ -20,7 +20,7 @@ I didn’t adhere to any particular design language or standards as none were pr
 ***********************************************************************
 
 
-## Deliverable 2, Employee Survey
+## Deliverable 2, Job Seeker/Employee Survey
 
 Name_________________________  Age________________
 Gender M___ F____ Ethnicity_____________
